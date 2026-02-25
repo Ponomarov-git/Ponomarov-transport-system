@@ -10,3 +10,9 @@ async def get_db_session() -> AsyncGenerator[AsyncSession, None]:
     """Generator sesji DB dla API."""
     async for session in get_db():
         yield session
+
+
+async def get_db_session() -> AsyncGenerator[AsyncSession, None]:
+    """Generator sesji DB dla API."""
+    async for session in get_db():
+        yield session

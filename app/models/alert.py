@@ -5,9 +5,6 @@ from typing import Optional
 from sqlalchemy import String, ForeignKey, Enum as SQLEnum, Boolean, Text
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
-from app.database.base import Base
-from app.database.base import TimestampMixin
-from app.utils.enums import AlertSeverity, AlertType
 
 
 class Alert(Base, TimestampMixin):
